@@ -9,8 +9,16 @@
 
 - `git`, `brew`
 - `karabiner` (Karabiner-Elements)
-- `vim`, `fish`
+- `vim`
 - `mactex`, `lua`, `aspell`, `ctags`
+
+## Shell
+
+Same bash setup as Linux / WSL (linked by `install.sh`). Make it the login shell:
+
+```sh
+chsh -s /bin/bash
+```
 
 ## System Preferences
 

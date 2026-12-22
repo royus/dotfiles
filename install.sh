@@ -74,12 +74,10 @@ link() {
 # common — all platforms
 link .vimrc ~/.vimrc
 
-# linux + wsl shared
-if [[ $OS == linux || $OS == wsl ]]; then
-	link linux/.bashrc       ~/.bashrc
-	link linux/.bash_profile ~/.bash_profile
-	link linux/.inputrc      ~/.inputrc
-fi
+# bash — all platforms
+link linux/.bashrc       ~/.bashrc
+link linux/.bash_profile ~/.bash_profile
+link linux/.inputrc      ~/.inputrc
 
 # mac — karabiner/btt are managed via app UI; see README
 if [[ $OS == mac ]]; then

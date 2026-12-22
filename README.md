@@ -21,7 +21,7 @@ into `$HOME`. Existing files are moved aside to `*.bak.YYYYMMDDHHMMSS`
 dotfiles/
 ├── install.sh       installer script
 ├── .vimrc           Vim config (all platforms)
-├── linux/           Linux / WSL configs (.bashrc, .bash_profile, .inputrc)
+├── linux/           bash configs, all platforms (.bashrc, .bash_profile, .inputrc)
 ├── mac/             macOS configs (Karabiner, BetterTouchTool) and setup notes
 ├── windows/         Windows AutoHotkey scripts, setup.ps1, and setup notes
 └── apps/            cross-platform app configs (Vimium, ...)
@@ -32,9 +32,9 @@ dotfiles/
 | File | linux | wsl | mac |
 |---|:-:|:-:|:-:|
 | `.vimrc` | ✓ | ✓ | ✓ |
-| `linux/.bashrc` | ✓ | ✓ | – |
-| `linux/.bash_profile` | ✓ | ✓ | – |
-| `linux/.inputrc` | ✓ | ✓ | – |
+| `linux/.bashrc` | ✓ | ✓ | ✓ |
+| `linux/.bash_profile` | ✓ | ✓ | ✓ |
+| `linux/.inputrc` | ✓ | ✓ | ✓ |
 
 ## Eucalyn layout reference
 

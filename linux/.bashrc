@@ -21,6 +21,10 @@ if [ -x /usr/bin/dircolors ]; then
 	alias grep='grep --color=auto'
 	alias fgrep='fgrep --color=auto'
 	alias egrep='egrep --color=auto'
+elif [ "$(uname -s)" = Darwin ]; then
+	export CLICOLOR=1
+	export BASH_SILENCE_DEPRECATION_WARNING=1
+	alias grep='grep --color=auto'
 fi
 alias ll='ls -alF'
 alias la='ls -A'
@@ -37,6 +41,8 @@ if ! shopt -oq posix; then
 		. /usr/share/bash-completion/bash_completion
 	elif [ -f /etc/bash_completion ]; then
 		. /etc/bash_completion
+	elif [ -f /usr/local/etc/bash_completion.d/git-completion.bash ]; then
+		. /usr/local/etc/bash_completion.d/git-completion.bash
 	fi
 fi
 
