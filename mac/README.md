@@ -32,8 +32,23 @@
 ### Karabiner-Elements
 
 `mac/.karabiner_macbook.json` — full profile for the MacBook built-in keyboard
-(`\` → Return and other remaps). Either import via the Karabiner-Elements UI,
+(JIS, used with the US/ABC layout). Either import via the Karabiner-Elements UI,
 or copy to `~/.config/karabiner/karabiner.json`.
+
+The remaps match `windows/ahk/special.ahk` by physical position:
+
+| Physical key (JIS) | Output | AHK counterpart |
+|---|---|---|
+| `@` (right of `P`) | Backspace | `[::Backspace` |
+| `[` | `[` | `]::[` |
+| `]` | `]` | `\::]` |
+| `_` (left of right Shift) | right Shift | `sc073::RShift` |
+| `¥` | `\` | `sc07d::\` |
+| `かな` (right of Space) | Return | `sc079::Enter` (`変換`) |
+| right `⌘` | `かな` | `sc070` (`カタカナ/ひらがな`) |
+| right Shift | `` ` `` / `~` | none (JIS Macs have no `半角/全角` key) |
+
+`return` and `delete` keep their own functions.
 
 ### BetterTouchTool
 
@@ -51,6 +66,7 @@ Karabiner-Elements → Preferences → Complex modifications → Add rule.
 The rules apply only to the MacBook built-in keyboard (external keyboards keep
 their hardware layout).
 
-- `japanese_eisuu` / `japanese_kana`:
+- `japanese_eisuu` / `japanese_kana` (with the profile above, `japanese_kana` is
+  the physical right `⌘`):
   - tap → IME toggle (英数 / かな)
   - hold → arrow layer
