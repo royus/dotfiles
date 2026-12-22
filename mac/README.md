@@ -19,7 +19,7 @@
 - Use Windows-like shortcuts
 - Disable live conversion
 - Auto-switch input source per document
-- Change to half-width space
+- Half-width space: no such setting in the built-in IME; see the Karabiner rule below
 
 ### Accessibility
 
@@ -69,4 +69,11 @@ their hardware layout).
 - `japanese_eisuu` / `japanese_kana` (with the profile above, `japanese_kana` is
   the physical right `⌘`):
   - tap → IME toggle (英数 / かな)
+  - tap while composing → half-width alphanumeric / katakana (sent as F10 / F7,
+    like the Windows IME setup); a second tap of the same key → 英数 / かな
   - hold → arrow layer
+- Half-width space: in Japanese input, Space is sent as `Shift`+Space unless
+  text is being composed. Karabiner cannot see the IME state, so "composing"
+  means a character key was typed since the last Return or IME-off tap. Deleting
+  the text or committing it with a click leaves the next Space full-width until
+  Return is pressed or `英数` is tapped twice. Keep this rule above the key remap.
