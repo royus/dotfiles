@@ -80,8 +80,12 @@ their hardware layout).
   - tap while composing → half-width alphanumeric / katakana (sent as F10 / F7,
     like the Windows IME setup); a second tap of the same key → 英数 / かな
   - hold → arrow layer
-- Half-width space: in Japanese input, Space is sent as `Shift`+Space unless
-  text is being composed. Karabiner cannot see the IME state, so "composing"
-  means a character key was typed since the last Return or IME-off tap. Deleting
-  the text or committing it with a click leaves the next Space full-width until
-  Return is pressed or `英数` is tapped twice. Keep this rule above the key remap.
+- Half-width space: in Japanese input with nothing being composed, Space is
+  sent as `英数`, Space, `かな`. (`Shift`+Space is not enough: the IME picks the
+  width from the preceding character and `Shift` only reverses that choice.)
+  Karabiner cannot see the IME state, so the `ime_composing` variable guesses it:
+  0 none, 1 typing, 2 / 3 converted by `英数` / `かな`, 4 converting by Space.
+  From 1, Space is sent as `Shift`+Space, which converts while typing and is
+  usually half-width if the text was in fact deleted. A full-width space can
+  still appear after committing with a click; Return resets the state. Keep this
+  rule above the key remap.
