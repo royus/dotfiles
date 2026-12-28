@@ -87,5 +87,5 @@ their hardware layout).
   0 none, 1 typing, 2 / 3 converted by `英数` / `かな`, 4 converting by Space.
   From 1, Space is sent as `Shift`+Space, which converts while typing and is
   usually half-width if the text was in fact deleted. A full-width space can
-  still appear after committing with a click; Return resets the state. Keep this
-  rule above the key remap.
+  still appear after committing with a click; Return resets the state in every
+  input mode. Keep this rule above the key remap.
