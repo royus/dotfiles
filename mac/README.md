@@ -26,6 +26,7 @@ chsh -s /bin/bash
 
 - Use Windows-like shortcuts
 - Disable live conversion
+- Disable predictive candidates (推測候補表示): with them on, Backspace after undoing a conversion commits the remaining text
 - Auto-switch input source per document
 - Half-width space: no such setting in the built-in IME; see the Karabiner rule below
 
