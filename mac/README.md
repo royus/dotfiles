@@ -79,7 +79,8 @@ their hardware layout).
   the physical right `⌘`):
   - tap → IME toggle (英数 / かな)
   - tap while composing → half-width alphanumeric / katakana (sent as F10 / F7,
-    like the Windows IME setup); a second tap of the same key → 英数 / かな
+    like the Windows IME setup); a second tap of the same key → 英数 / かな;
+    Backspace right after → back to hiragana (sent as F6) instead of deleting
   - hold → arrow layer
 - Half-width space: in Japanese input with nothing being composed, Space is
   sent as `英数`, Space, `かな`. (`Shift`+Space is not enough: the IME picks the
